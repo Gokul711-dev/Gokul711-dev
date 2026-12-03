@@ -67,8 +67,8 @@ I build and ship software end to end: writing, debugging, testing, explaining an
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Gokul711-dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gokul711-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img height="180" src="https://github-readme-stats-extended.vercel.app/api?username=Gokul711-dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+<img height="180" src="https://github-readme-stats-extended.vercel.app/api/top-langs/?username=Gokul711-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gokul711-dev&theme=tokyonight&hide_border=true" />
 
