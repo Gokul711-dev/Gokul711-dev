@@ -130,15 +130,6 @@ I build and ship software end to end: writing, debugging, testing, explaining an
 </details>
 
 <details>
-<summary><b>🤝 Operations & Client Coordinator</b> · Family Business · Karnataka · <i>Jun 2026 – Present</i></summary>
-
-<br/>
-
-- Coordinated work across onsite and offsite locations and acted as the main customer contact: understanding requirements, sharing updates and resolving issues
-
-</details>
-
-<details>
 <summary><b>🐍 Python (AI/ML) Intern</b> · Net2Next Technologies, Chikkamagaluru · <i>Feb 2025 – Mar 2025</i></summary>
 
 <br/>
