@@ -107,6 +107,10 @@ I build and ship software end to end: writing, debugging, testing, explaining an
 
 ### 📌 Pinned Repositories
 
+<a href="https://github.com/Gokul711-dev/LeetCode"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Gokul711-dev&repo=LeetCode&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/Gokul711-dev/ahi-ai"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Gokul711-dev&repo=ahi-ai&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/Gokul711-dev/Tab-Vault"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Gokul711-dev&repo=Tab-Vault&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/Gokul711-dev/Ahi-designstudio"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Gokul711-dev&repo=Ahi-designstudio&theme=tokyonight&hide_border=true" /></a>
 <a href="https://github.com/Gokul711-dev/Python_Security_Tools"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Gokul711-dev&repo=Python_Security_Tools&theme=tokyonight&hide_border=true" /></a>
 <a href="https://github.com/Gokul711-dev/Cybersecurity-Home-Lab"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Gokul711-dev&repo=Cybersecurity-Home-Lab&theme=tokyonight&hide_border=true" /></a>
 ---
